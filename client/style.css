@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background: #f2f2f2; margin: 0; padding: 20px; }
+h1 { text-align: center; }
+#videoContainer { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 20px 0; }
+video { width: 300px; height: 200px; background: black; }
+ul { list-style: none; padding: 0; }
+button { padding: 10px 20px; margin: 5px; }
